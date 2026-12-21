@@ -1,8 +1,8 @@
 module github.com/P1zz/telegramBot-cli
 
-go 1.27 //Minimum required version for build or run
+go 1.27.5 //Minimum required version for build or run
 
-toolchain go1.27.2 //Actual version developer use to develop and build
+toolchain go1.27.5 //Actual version developer use to develop and build
 
 require (
 	github.com/go-telegram/bot v1.32.0
